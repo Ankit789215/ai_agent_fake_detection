@@ -1,0 +1,6 @@
+{
+    "directory": ".",
+    "canonical_apk": "c:\\Users\\Ankit Mishra\\Desktop\\mh\\YouTube.apk",
+    "fuzzy_threshold": 70,
+    "webhook_url": "https://ankitfraud7892.app.n8n.cloud/webhook-test/apk-upload"
+}

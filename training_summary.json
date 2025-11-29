@@ -1,0 +1,17 @@
+{
+  "training_time": 0.22789812088012695,
+  "total_files": 14,
+  "original_files": 7,
+  "modded_files": 7,
+  "feature_count": 33,
+  "extraction_time": 43.20185112953186,
+  "best_model": "NeuralNetwork",
+  "best_accuracy": 0.3333333333333333,
+  "model_results": {
+    "NeuralNetwork": {
+      "accuracy": 0.3333333333333333,
+      "cv_mean": 0.5555555555555555,
+      "cv_std": 0.0785674201318386
+    }
+  }
+}

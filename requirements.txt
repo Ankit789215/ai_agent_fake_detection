@@ -1,0 +1,9 @@
+androguard
+ssdeep
+joblib
+requests
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
